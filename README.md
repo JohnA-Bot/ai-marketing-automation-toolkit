@@ -1,5 +1,7 @@
 # AI Marketing Automation Toolkit
 
+![Project screenshot](screenshot.png)
+
 Practical building blocks for AI-assisted marketing and CRM automation, by John Adalumo.
 
 ## What is inside
